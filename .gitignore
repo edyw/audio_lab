@@ -1,0 +1,31 @@
+# ESP-IDF build directory
+build/
+
+# Project configuration
+# Note: Keep 'sdkconfig.defaults' in version control instead
+sdkconfig
+sdkconfig.old
+
+
+# IDF Component Manager (Modern dependency management)
+managed_components/
+dependencies.lock
+
+# Python artifacts from idf.py and internal tools
+__pycache__/
+.pytest_cache/
+pytest_embedded_log/
+*.egg-info/
+
+# VS Code / IDE specific settings
+.vscode/
+.clangd/
+.ccls-cache/
+
+# Binary and log files
+*.bin
+*.elf
+*.map
+build_summary_*.xml
+app_info_*.txt
+size_info_*.txt
